@@ -1,0 +1,12 @@
+<svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+<circle cx="32" cy="32" r="31" fill="#FFFFFF" stroke="#E0E0E0" stroke-width="1"/>
+
+<g transform="translate(32, 32)">
+<path d="M 0,-16 L 2,-10 L 5,-12 L 4,-6 L 8,-8 L 6,-2 L 11,-3 L 8,2 L 12,1 L 8,6 L 11,8 L 6,9 L 7,13 L 2,10 L 1,15 L 0,9 L -1,15 L -2,10 L -7,13 L -6,9 L -11,8 L -8,6 L -12,1 L -8,2 L -11,-3 L -6,-2 L -8,-8 L -4,-6 L -5,-12 L -2,-10 Z" 
+fill="#DC143C" 
+stroke="#8B0000" 
+stroke-width="0.5"/>
+</g>
+
+<text x="32" y="55" font-family="Arial, sans-serif" font-size="8" font-weight="600" fill="#333333" text-anchor="middle">CA</text>
+</svg>
